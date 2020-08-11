@@ -1,4 +1,4 @@
-**Introduction: Energy Usage Today**
+## **Introduction: Energy Usage Today**
 
 In the United States, fossil fuels make up 62.7% of  energy consumption whereas renewable energies only make up 17.5%. These fuels take carbon out of 
 the ground, where it has been separate from the rest of the carbon cycle for millennia, and reintroduce it into our atmosphere. This has disrupted the 
@@ -18,13 +18,13 @@ many more. There are three main problems with these energy sources. They are eit
 transportable. Although renewable energies may be clean and renewable, they cannot be used to power big machinery such as cars or tools.
 For more background on fossil fuels and the carbon cycle click here.
 
-**Carbon Neutrality:**
+## **Carbon Neutrality:**
 
 As a response to the problems caused by an overuse of fossil fuels, scientists around the world have worked on researching effective, easily transportable, and renewable carbon neutral alternatives. One category of fuels they have found are biological based fuel sources known as biofuels. Enter Algae biofuels. During cultivation, algae takes carbon dioxide out of the atmosphere and converts it into energy for growth. The algae can then be harvested and converted to a crude oil “green crude” that can then be refined and used as a fuel source. Whatever CO2 green crude releases into the environment, it has previously taken in through photosynthesis. Therefore, a near-carbon-neutral fuel is produced. This means that algal biofuels maintain the atmosphere's equilibrium. 
 
 Watch this video from the Department of Energy for a quick visual of how this takes place or this one from Exxon Mobile which does it on a much smaller scale.
 
-**Benefits of Algal Biofuels:**
+## **Benefits of Algal Biofuels:**
 
 We have already discussed some major benefits to algal biofuels: The fact that they are carbon neutral, renewable, and are easily transportable. However,
 there is one more major benefit to algal biofuels that sets it above energy from crops like corn. This benefit is space. Algal biofuels can be used to 
@@ -33,7 +33,7 @@ algal biofuel reactors can be placed in the same amount of space, which allows f
 
 However, Algal biofuels do have some drawbacks as you will see later in this project. 
 
-**Activity Objectives:**
+## **Activity Objectives:**
 
 Through this activity, students will:
 * Be introduced to the process of data cleaning, management, and analysis as well as have the opportunity to explore a complex data set in a coding environment.
