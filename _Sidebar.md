@@ -12,4 +12,4 @@
 
 [Part 2: Integrating Algae Starvation](Integrating-Algae-Starvation)
 
-[Part 2: NetLogo Model](Integrating-Algae-Starvation)
+[Part 3: NetLogo Model](Integrating-Algae-Starvation)
