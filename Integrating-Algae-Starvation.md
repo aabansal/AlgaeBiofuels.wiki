@@ -23,6 +23,7 @@ The algae strain used in the data is *Chlamydomonas reinhardtii* (CC-1690).
 
 
 ## Loading Libraries & Data
+Remember to create a new New Notebook before continuing.  
 Like in Part 1, we will need to load all of the necessary Python libraries for data manipulation and visualization.
 ```
 # Import necessary libraries.
@@ -36,7 +37,7 @@ import seaborn as sns
 import scipy
 print("Setup Complete")
 ```
-
+Also like in Part 1, we need to import our data, and check that it is complete.
 ```
 #Import Data and check that the data is not corrupt or damaged
 src_url = 'https://raw.githubusercontent.com/aabansal/AlgaeBiofuels/master/data/raw/All_Phenotype_Data_N_starvation.csv'
