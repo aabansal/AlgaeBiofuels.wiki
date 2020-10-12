@@ -1,8 +1,17 @@
-# Goals
+## Understanding the Data
+Before we jump into our data analysis, let's get a brief idea of what the dataset we're going to use in Part 2 is about.
+
+The data used here comes from ISB, provided to us by our mentor Jake Valenzuela. Unlike the previously used raceway dataset, this data was collected in a controlled lab setting. So, although we have far fewer datapoints and trials(only two here, to be exact) we can expect our data to be much cleaner and much more accurate.
+
+Two algae samples were tested for 96 hours each, during which they would go through three periods: **replete** (48hr), **starvation** (24hr), and **resupplementation** (24hr). These three periods represent the amount of nitrate supplied to the algae. In replete, the algae would be fed a sufficient amount of nitrate. In starvation, the algae would be starved of nitrate. And, in resupplementation, the algae would once again be fed a sufficient amount of nitrate. Over the course of the experiment, the algae would be regularly observed and variables such as biomass, cell count, and lipid yield would be recorded.
+
+The algae strain used in the data is *Chlamydomonas reinhardtii* (CC-1690).
+
+### Goals
 1.   Visualize lipid and biomass changes based on NO3 starvation.
 2.   Gather numerical insights about the change in lipid content based on the length and extremity of the starvation period.
 
-The algae strain used in the data is *Chlamydomonas reinhardtii* (CC-1690).
+
 
 ### Guide to Variable Names
 
@@ -14,7 +23,7 @@ The algae strain used in the data is *Chlamydomonas reinhardtii* (CC-1690).
 
 
 ## Loading Libraries & Data
-
+Like in Part 1, we will need to load all of the necessary Python libraries for data manipulation and visualization.
 ```
 # Import necessary libraries.
 import numpy as np
@@ -36,7 +45,7 @@ df.head()
 ```
 
 ## Data Visualization
-
+Below is a tool we built in Colab to visualize how the different variables recorded would change over the three starvation periods. We suggest you copy-paste this into Colab and see what you find; it isn't necessary to try and understand every part of the code here, as most of it is just sorting and visualizing the data, similar to Part 1. Record what you find about how the supplementation periods affect different variables.
 ```
 #@title Graph Generator
 Y = 'NR_Avg' #@param ["Counts_Avg", "QY_Avg", "OD680_Avg", "OD720_Avg", "NR_Avg", "Specific_NR", "BD_Avg", "Specific_BD", "mM_NO3", "mM_PO4", "mM_SO4"]
@@ -64,6 +73,8 @@ elif Plot == 'Scatter':
 
 What is the slope of lipid accumulation during these periods? Changes in biomass?
 
+Here, we used SciPy to run linear regressions of how the Nile Red(for lipids) and OD720(for biomass) changed over time to inform our NetLogo systems model. If you'd like to see the numbers for yourself, feel free to run this code in your Colab file.
+
 ```
 df_replete = df.loc[df['Supplementation'] == 'Replete']
 print('Replete:')
@@ -82,7 +93,5 @@ print(scipy.stats.linregress(df_resupp['Hours']-48, df_resupp['OD720_Avg']))
 
 sns.regplot(x=df_replete['Hours'], y=df_replete['OD720_Avg'])
 ```
-
-### These slopes will be used to help inform our systems model in NetLogo.
 
 You are now ready to move on to [part 3.](NetLogo-Models)
