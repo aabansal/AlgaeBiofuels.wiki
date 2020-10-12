@@ -85,4 +85,4 @@ sns.regplot(x=df_replete['Hours'], y=df_replete['OD720_Avg'])
 
 ### These slopes will be used to help inform our systems model in NetLogo.
 
-You are now ready to move on to [part 3](NetLogo-Model)
+You are now ready to move on to [part 3](NetLogo-Models)
