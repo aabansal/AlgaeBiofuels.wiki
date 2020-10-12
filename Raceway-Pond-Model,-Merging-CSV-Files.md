@@ -1,7 +1,7 @@
-### Merging csv Files
+### Merging CSV Files
 For this analysis, we want to look at a multitude of factors in relation to algae cultivation. Specifically, we want to look at the production of usable Fatty Acid Methyl Esters (FAMEs), a type of lipid within the algae, for biofuel production.
 
-The original dataset has different CSV files for each part of the dataset. For example, data relating to the biological composition of the algae (including FAME production) is saved as 'ATP3-UFS-Composition.csv'. Harvest data is kept in the 'ATP3-UFS-SummaryCombinedData.csv' file. Weather and Instrumentation data are kept in the 'ATP3-UFS-Instrumentation-daily.csv'and 'ATP3-UFS-Weather-daily.csv' files respectively. We need to combine these files into one csv in order to compare the factors that we are interested in.
+The original dataset has different CSV files for each part of the dataset. For example, data relating to the biological composition of the algae (including FAME production) is saved as 'ATP3-UFS-Composition.csv'. Harvest data is kept in the 'ATP3-UFS-SummaryCombinedData.csv' file. Weather and Instrumentation data are kept in the 'ATP3-UFS-Instrumentation-daily.csv'and 'ATP3-UFS-Weather-daily.csv' files respectively. We need to combine these files into one CSV in order to compare the factors that we are interested in.
 
 (For more background information on the dataset, visit the [research presentation page](https://www.nature.com/articles/sdata2018267) . The original Kaggle notebook containing all csv files can be found [here.](https://www.kaggle.com/stargarden/the-algae-testbed-publicprivate-partnership-atp3))
 ```# Import the CSV files as DataFrames (a type of two-dimensional data structure that we imported with the Pandas library)
