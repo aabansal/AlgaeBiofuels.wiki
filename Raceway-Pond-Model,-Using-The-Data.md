@@ -84,4 +84,4 @@ Look at the notable correlations and write them down.
 
 Congratulations! You are done with this part of the tutorial. This part took the longest because of how much work we had to do cleaning up the data. The next part of the tutorial involves lab data, which is much cleaner and controlled than real world data. 
 
-You are now ready to move on to [part 2.](Raceway-Pond-Model,-Using-The-Data)
+You are now ready to move on to [part 2.](Integrating-Algae-Starvation)
