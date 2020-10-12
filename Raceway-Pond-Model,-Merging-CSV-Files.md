@@ -3,14 +3,14 @@ For this analysis, we want to look at a multitude of factors in relation to alga
 
 The original dataset has different CSV files for each part of the dataset. For example, data relating to the biological composition of the algae (including FAME production) is saved as 'ATP3-UFS-Composition.csv'. Harvest data is kept in the 'ATP3-UFS-SummaryCombinedData.csv' file. Weather and Instrumentation data are kept in the 'ATP3-UFS-Instrumentation-daily.csv'and 'ATP3-UFS-Weather-daily.csv' files respectively. We need to combine these files into one CSV in order to compare the factors that we are interested in.
 
-(For more background information on the dataset, visit the [research presentation page](https://www.nature.com/articles/sdata2018267) . The original Kaggle notebook containing all csv files can be found [here.](https://www.kaggle.com/stargarden/the-algae-testbed-publicprivate-partnership-atp3))
+(For more background information on the dataset, visit the [research presentation page](https://www.nature.com/articles/sdata2018267) . The original Kaggle notebook containing all CSV files can be found [here.](https://www.kaggle.com/stargarden/the-algae-testbed-publicprivate-partnership-atp3))
 ```# Import the CSV files as DataFrames (a type of two-dimensional data structure that we imported with the Pandas library)
 composition_data = pd.read_csv(composition_url, index_col=0, parse_dates=['DATETIME'])
 input_data = pd.read_csv(input_url, index_col=0, parse_dates=['DateTime'])
 instrumentation_data = pd.read_csv(instrumentation_url, index_col = 0, parse_dates=['Date'])
 weather_data = pd.read_csv(weather_url, index_col = 0, parse_dates=['Date'])
 ```
-Here, we are using the function pd.read_csv (from the pandas library) to convert the csv files into 2 dimensional dataframes that we can work with in python.
+Here, we are using the function pd.read_csv (from the Pandas library) to convert the CSV files into 2 dimensional dataframes that we can work with in Python.
 ```
 # Clean the Harvest Data
 input_data= input_data[input_data['Analytical.Sample.ID'].notna()]
@@ -27,7 +27,7 @@ input_data = input_data.set_index("Analytical.Sample.ID")
 # Merge files into new DataFrame "combined_data"
 combined_data = composition_data.merge(input_data)
 ```
-Here, we first dropped the rows that had na values in the 'Analytical.Sample.ID' column, then we set the row index to 'Analytical.Sample.ID', then we finished by merging the files into a new dataframe using the .merge() function (pandas library)
+Here, we first dropped the rows that had NA values in the 'Analytical.Sample.ID' column, then we set the row index to 'Analytical.Sample.ID', then we finished by merging the files into a new dataframe using the .merge() function (Pandas library)
 ```
 # Clean up redundant and unnecessary columns
 pd.DataFrame.drop_duplicates(combined_data)
@@ -54,7 +54,7 @@ combined_data = combined_data.merge(mid_merge, left_index=True, right_on=['SiteI
 #export newly combined csv to google colab file repository
 combined_data.to_csv("/content/Combined_Data.csv")
 ```
-Next, we cleaned up the data so it would be easier to work with. We removed the columns that were not needed using the .drop() function (pandas library), we prepped the dataframes for merging by converting values from 'Date' (which was previously a string) into datetime objects using the .to_datetime() function (pandas library). Then, we renamed a column so that the .merge() function would recognize the shared column between the two dataframes. Lastly, we merged the dataframes then exported the dataframe to a csv file. 
+Next, we cleaned up the data so it would be easier to work with. We removed the columns that were not needed using the .drop() function (pandas library), we prepped the dataframes for merging by converting values from 'Date' (which was previously a string) into datetime objects using the .to_datetime() function (pandas library). Then, we renamed a column so that the .merge() function would recognize the shared column between the two dataframes. Lastly, we merged the dataframes then exported the dataframe to a CSV file. 
 Now that we have finished cleaning our data, Our workspace is almost set up to begin working with the data. Run this block of code to preview the data.
 ```
 combined_data.head()
