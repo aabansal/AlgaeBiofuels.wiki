@@ -19,4 +19,4 @@ To use either model, start by reading the ***info tab in the file***. It will el
 ### How it was made:    
 The model was made using the systems dynamic modeler in NetLogo to allow the dynamic flow of conditions off of starting variables. Some inputs control the outputs of random number generators that are used to control daily values, like temperature. Most of the model is generated using custom built code, to get around limitations with NetLogo modeling. 
 
-You are now ready to move on to [Part 4](Analysis-&-Citations)
+You are now ready to move on to [part 4.](Analysis-&-Citations)
