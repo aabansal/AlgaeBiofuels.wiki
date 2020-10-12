@@ -1,1 +1,1 @@
-This project is a project designed to analyze how different environmental and nutritional factors affect lipid and biomass production in yeast. If you want to work through this project, check out the other pages. Start with the intro and continue working through all the contents. 
+This project is a project designed to analyze how different environmental and nutritional factors affect lipid and biomass production in yeast. If you want to work through this project, check out the other pages. Start with the [intro](Introduction) and continue working through all the contents. 
