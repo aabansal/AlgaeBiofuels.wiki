@@ -7,7 +7,7 @@ In order to explore the models, you will need to clone the GitHub repository. Yo
 ### How to use the NetLogo Model:
 The are **Two** methods to go through the models.
 
-Method 1: This is the preferred method. Open up the word document called _Model Walkthrough_ in the NetLogo File. The links to the models are going to be listed farther down this page, and on the document. If you already have NetLogo Installed, under the NetLogo File, you will find two NetLogo files: one for each of the two models, and you can use the app if you prefer.
+Method 1: This is the preferred method. Open up the word document called _Model Walkthrough_ in the NetLogo File. Or you can click this [link](https://github.com/aabansal/AlgaeBiofuels/blob/master/NetLogo/Model%20Walkthrough.docx) and download the word file there. The links to the models are going to be listed farther down this page, and on the document. If you already have NetLogo Installed, under the NetLogo File, you will find two NetLogo files: one for each of the two models, and you can use the app if you prefer.
 
 Model 2: This is the non-recommended method. Follow the information below. You will access the models through the same method as listed above. Going this route will mean you will not get led through the models, 
 To use either model, start by reading the ***info tab in the file***. It will elaborate on everything written here, explaining in detail how either model works. If the model breaks, or you get confused **_PLEASE_** go back to the first method.
