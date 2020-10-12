@@ -36,3 +36,5 @@ Through this activity, students will:
 * Understand the different pros and cons of clean laboratory data and real-world data, as well as how these differences affects the data processing and results of a scientific analysis.
 * Participate in the process of deriving useful information from scientific data to be included in the creation of a scientific model.
 * Understand the limits of an algae cultivation model, why the limits may arise, and the usefulness of the model in spite of these limits.
+
+You are now ready to move onto [part 1](Raceway-Pond-Model-Introduction)
