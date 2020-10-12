@@ -10,4 +10,4 @@
 
 [Part 1, Step 4: Raceway Pond Model](Raceway-Pond-Model,-Using-The-Data)
 
-[Part 2:](Integrating-Algae-Starvation)
+[Part 2: Integrating Algae Starvation](Integrating-Algae-Starvation)
