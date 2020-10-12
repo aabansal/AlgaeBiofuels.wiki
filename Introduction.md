@@ -1,10 +1,5 @@
 ## **Introduction: Energy Usage Today**
 
-In the United States, fossil fuels make up 62.7% of  energy consumption whereas renewable energies only make up 17.5%. These fuels take carbon out of 
-the ground, where it has been separate from the rest of the carbon cycle for millennia, and reintroduce it into our atmosphere. This has disrupted the 
-balance of the global ecosystem by what climate scientists call the greenhouse effect: where heat from the sun becomes trapped in earth's atmosphere by 
-gases such as carbon dioxide, raising the earth's temperature above normal causing climate change.
-
 In the United States, fossil fuels make up 62.7% of our energy consumption. These fuels come from ancient biomass deposits deep in the earth’s crust. 
 The process of harvesting fossil fuels involves drilling deep down for crude oil, natural gas, or coal and burning it to produce energy. While having 
 been the source of much technological advancement for humankind, a major downside of the fossil fuels process has been the disruption of the carbon cycle 
