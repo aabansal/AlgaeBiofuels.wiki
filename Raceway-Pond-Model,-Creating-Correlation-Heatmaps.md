@@ -79,4 +79,4 @@ Write down answers to the following questions:
 2. Which correlations are consistent across Algal species? Which differ with each species?
 Write down any significant correlations!
 
-Move on to the next [step](Raceway-Pond-Model,-Using-The-Data)
+Move on to the next [step.](Raceway-Pond-Model,-Using-The-Data)
