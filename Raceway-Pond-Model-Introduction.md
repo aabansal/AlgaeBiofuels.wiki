@@ -31,4 +31,4 @@ instrumentation_url = 'https://raw.githubusercontent.com/aabansal/AlgaeBiofuels/
 weather_url = 'https://raw.githubusercontent.com/aabansal/AlgaeBiofuels/master/data/raw/ATP3-UFS-Weather-daily.csv'
 input_url = 'https://raw.githubusercontent.com/aabansal/AlgaeBiofuels/master/data/raw/ATP3-UFS-SummaryCombinedData.csv'
 ```
-Move on to the next [step](Raceway-Pond-Model,-Merging-CSV-Files)
+Move on to the next [step.](Raceway-Pond-Model,-Merging-CSV-Files)
