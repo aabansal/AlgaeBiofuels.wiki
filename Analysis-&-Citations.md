@@ -12,4 +12,7 @@ Algal biofuels seem very appealing. They are carbon neutral, take up very little
 2. The Algae Testbed Public-Private Partnership ATP3 | NREL. [accessed 2020Aug.10]. https://data.nrel.gov/submissions/76
 3. Green Algae Biofuels - Baliga Lab. [accessed 2020Aug.10]. https://baliga.systemsbiology.net/projects/green-algae-biofuels/
 4. Knoshaug, E. P. et al.  Unified field studies of the algae testbed public-private partnership . [accessed 2020Aug.10]. https://www.nature.com/articles/sdata2018267 
-5. Wilensky, U. (1999). NetLogo. http://ccl.northwestern.edu/netlogo/. Center for Connected Learning and Computer-Based Modeling, Northwestern University, Evanston, IL.
+5. What are Biofuels? | Biofuels. [accessed 2020Aug.17]. http://learnbiofuels.org/what-are-biofuels 
+6. Biofuels Basics. energy.gov. [accessed 2020Aug.17]. https://www.energy.gov/eere/bioenergy/biofuels-basics#:~:text=The%20two%20most%20common%20types,first%20generation%20of%20biofuel%20technology.&text=The%20Bioenergy%20Technologies%20Office%20(BETO,and%20algae%2Dbased)%20resources. 
+7. Disadvantages of Biofuels - Land Use - Biofuels. [accessed 2020Aug.18]. http://biofuel.org.uk/land-use.html 
+8. Wilensky, U. (1999). NetLogo. http://ccl.northwestern.edu/netlogo/. Center for Connected Learning and Computer-Based Modeling, Northwestern University, Evanston, IL.
