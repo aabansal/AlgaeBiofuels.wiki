@@ -3,7 +3,7 @@ For this analysis, we want to look at a multitude of factors in relation to alga
 
 The original dataset has different CSV files for each part of the dataset. For example, data relating to the biological composition of the algae (including FAME production) is saved as 'ATP3-UFS-Composition.csv'. Harvest data is kept in the 'ATP3-UFS-SummaryCombinedData.csv' file. Weather and Instrumentation data are kept in the 'ATP3-UFS-Instrumentation-daily.csv'and 'ATP3-UFS-Weather-daily.csv' files respectively. We need to combine these files into one CSV in order to compare the factors that we are interested in.
 
-(For more background information on the dataset, visit the [research presentation page](https://www.nature.com/articles/sdata2018267) . The original Kaggle notebook containing all CSV files can be found [here.](https://www.kaggle.com/stargarden/the-algae-testbed-publicprivate-partnership-atp3))
+(For more background information on the dataset, visit the [research presentation page](https://www.nature.com/articles/sdata2018267) . The original source for the CSV files can be found [here.](https://data.nrel.gov/submissions/76))
 ```# Import the CSV files as DataFrames (a type of two-dimensional data structure that we imported with the Pandas library)
 composition_data = pd.read_csv(composition_url, index_col=0, parse_dates=['DATETIME'])
 input_data = pd.read_csv(input_url, index_col=0, parse_dates=['DateTime'])
