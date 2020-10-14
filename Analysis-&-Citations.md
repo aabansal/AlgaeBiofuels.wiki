@@ -9,7 +9,7 @@ Algal biofuels seem very appealing. They are carbon neutral, take up very little
 
 ## Citations
 1. A microalgae farm. The oval-shaped ponds are called raceways . [accessed 2020Aug.10]. http://news.algaeworld.org/a-microalgae-farm-the-oval-shaped-ponds-are-called-raceways/
-2. The Algae Testbed Public-Private Partnership ATP3 | Kaggle. [accessed 2020Aug.10]. https://www.kaggle.com/stargarden/the-algae-testbed-publicprivate-partnership-atp3
+2. The Algae Testbed Public-Private Partnership ATP3 | NREL. [accessed 2020Aug.10]. https://data.nrel.gov/submissions/76
 3. Green Algae Biofuels - Baliga Lab. [accessed 2020Aug.10]. https://baliga.systemsbiology.net/projects/green-algae-biofuels/
 4. Knoshaug, E. P. et al.  Unified field studies of the algae testbed public-private partnership . [accessed 2020Aug.10]. https://www.nature.com/articles/sdata2018267 
 5. Wilensky, U. (1999). NetLogo. http://ccl.northwestern.edu/netlogo/. Center for Connected Learning and Computer-Based Modeling, Northwestern University, Evanston, IL.
