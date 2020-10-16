@@ -18,7 +18,10 @@ To use either model, start by reading the ***info tab in the file***. It will el
 
 [Main (Raceway) Model](http://netlogoweb.org/web?https://raw.githubusercontent.com/aabansal/AlgaeBiofuels/master/NetLogo/Raceway%20Model.nlogo)
 
-If you want to use the models offline in a browser go to this other [repository](https://github.com/JazzManToo/AlgaeBiofuels-NetlogoHTML-Files).
+If you want to use the models offline in a browser go to this other [repository](https://github.com/JazzManToo/AlgaeBiofuels-NetlogoHTML-Files), and download the files, or clone the repository as shown on the following line.
+
+```git clone https://github.com/JazzManToo/AlgaeBiofuels-NetlogoHTML-Files.git```
+
 ### How it was made:    
 The model was made using the systems dynamic modeler in NetLogo to allow the dynamic flow of conditions off of starting variables. Some inputs control the outputs of random number generators that are used to control daily values, like temperature. Most of the model is generated using custom-built code, to get around limitations with NetLogo modeling. 
 
