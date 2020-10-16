@@ -95,4 +95,4 @@ print(scipy.stats.linregress(df_resupp['Hours']-48, df_resupp['OD720_Avg']))
 sns.regplot(x=df_replete['Hours'], y=df_replete['OD720_Avg'])
 ```
 
-You are now ready to move on to [part 3.](NetLogo-Models)
+You are now ready to move on to the [models](NetLogo-Models) we built with our analysis of datasets.
