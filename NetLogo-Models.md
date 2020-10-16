@@ -25,6 +25,6 @@ If you want to use the models offline in a browser go to this other [repository]
 ### How it was made:    
 The model was made using the systems dynamic modeler in NetLogo to allow the dynamic flow of conditions off of starting variables. Some inputs control the outputs of random number generators that are used to control daily values, like temperature. Most of the model is generated using custom-built code, to get around limitations with NetLogo modeling. 
 
-You are now ready to move on to our final[Analysis and Citations](Analysis-&-Citations)
+You are now ready to move on to our final [Analysis and Citations.](Analysis-&-Citations)
 
 [Click here for NetLogo Copyright Information](https://ccl.northwestern.edu/netlogo/docs/copyright.html)
