@@ -1,7 +1,7 @@
 ## Understanding the Data
 Before we jump into our data analysis, let's get a brief idea of what the dataset we're going to use in Part 2 is about.
 
-The data used here comes from ISB, provided to us by our mentor Jake Valenzuela. Unlike the previously used raceway dataset, this data was collected in a controlled lab setting. So, although we have far fewer datapoints and trials(only two here, to be exact) we can expect our data to be much cleaner and much more accurate.
+The data used here comes from ISB, provided to us by our mentor Jake Valenzuela. Unlike the previously used raceway dataset, this data was collected in a controlled lab setting. So, although we have far fewer datapoints and trials (only two here, to be exact) we can expect our data to be much cleaner and much more accurate.
 
 Two algae samples were tested for 96 hours each, during which they would go through three periods: **replete** (48hr), **starvation** (24hr), and **resupplementation** (24hr). These three periods represent the amount of nitrate supplied to the algae. In replete, the algae would be fed a sufficient amount of nitrate. In starvation, the algae would be starved of nitrate. And, in resupplementation, the algae would once again be fed a sufficient amount of nitrate. Over the course of the experiment, the algae would be regularly observed and variables such as biomass, cell count, and lipid yield would be recorded.
 
