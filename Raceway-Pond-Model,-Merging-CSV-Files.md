@@ -55,11 +55,11 @@ combined_data = combined_data.merge(mid_merge, left_index=True, right_on=['SiteI
 combined_data.to_csv("/content/Combined_Data.csv")
 ```
 Next, we cleaned up the data so it would be easier to work with. We removed the columns that were not needed using the .drop() function (pandas library), we prepped the dataframes for merging by converting values from 'Date' (which was previously a string) into datetime objects using the .to_datetime() function (pandas library). Then, we renamed a column so that the .merge() function would recognize the shared column between the two dataframes. Lastly, we merged the dataframes then exported the dataframe to a CSV file. 
-Now that we have finished cleaning our data, Our workspace is almost set up to begin working with the data. Run this block of code to preview the data.
+Now that we have finished cleaning our data, Our workspace is almost set up to begin analysis. Run this block of code to preview the data.
 ```
 combined_data.head()
 ```
-Now that is a lot of data. And it is only 5 rows of the DataFrame (which is over 2,000 rows long). There are also have 57 columns. Some of these columns are identifiers such as 'StrainID', 'SiteID', 'PondID', and 'Experiment ID' that helped us sort the data. Some other columns include data that is useful to us: 'Temp.C', 'pH_x', and 'RH(%)' which are measurements taken of Temperature, pH, and relative humidity respectively.
+Now that is a lot. And it is only 5 rows of the DataFrame (which is over 2,000 rows long). There are also have 57 columns. Some of these columns are identifiers such as 'StrainID', 'SiteID', 'PondID', and 'Experiment ID' that helped us sort the data. Some other columns include data that is useful to us: 'Temp.C', 'pH_x', and 'RH(%)' which are measurements taken of Temperature, pH, and relative humidity respectively.
 
 Something that you may have noticed is that some of the columns have NA values. This is bound to happen when we combine files because of the frequency with which certain measurements are taken. For example, columns from our 'input_data' include harvest data which can only be measured on days that the Algae was harvested. When we combine this type of data with 'Weather_data', which is taken daily, we will end up with some empty datapoints.
 
