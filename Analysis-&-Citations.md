@@ -7,6 +7,9 @@ As you may have noticed in the models, the average lipid content of the algae in
 
 Algal biofuels seem very appealing. They are carbon neutral, take up very little space, are supported by the Department of Energy, and only require water and nutrients to grow. So how come they are not widely used today? The reason is simple- they are too expensive. The DOE stated that “a scalable, sustainable and commercially viable system has yet to emerge” and that “systems for large-scale production of biofuels from algae must be developed on scales that are orders of magnitude larger than all current worldwide algal culturing facilities combined”. This means that the infrastructure which would allow for the widespread use of algal biofuels has not been developed nor implemented yet. Therefore, if we want to start using this clean energy, we have to make an active effort to start adopting it.
 
+## Special Thanks
+The Authors of this project give special thanks to Claudia Ludwig and Rachel Calder at Systems Education Experiences and Jake J. Valenzuela at the Institute for Systems Biology because of their continual support and mentorship during the development of this project.
+
 ## Citations
 1. A microalgae farm. The oval-shaped ponds are called raceways . [accessed 2020Aug.10]. http://news.algaeworld.org/a-microalgae-farm-the-oval-shaped-ponds-are-called-raceways/
 2. The Algae Testbed Public-Private Partnership ATP3 | NREL. [accessed 2020Aug.10]. https://data.nrel.gov/submissions/76
