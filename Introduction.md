@@ -1,4 +1,4 @@
-## **Introduction: Energy Usage Today**
+## **Energy Usage Today**
 
 In the United States, fossil fuels make up 62.7% of our energy consumption. These fuels come from ancient biomass deposits deep in the earth’s crust. 
 The process of harvesting fossil fuels involves drilling deep down for crude oil, natural gas, or coal and burning it to produce energy. While having 
@@ -17,7 +17,7 @@ For more background on fossil fuels and the carbon cycle click here.
 
 As a response to the problems caused by an overuse of fossil fuels, scientists around the world have worked on researching effective, easily transportable, and renewable carbon neutral alternatives. One category of fuels they have found are biological based fuel sources known as biofuels. Enter Algae biofuels. During cultivation, algae takes carbon dioxide out of the atmosphere and converts it into energy for growth. The algae can then be harvested and converted to a crude oil “green crude” that can then be refined and used as a fuel source. Whatever CO2 green crude releases into the environment, it has previously taken in through photosynthesis. Therefore, a near-carbon-neutral fuel is produced. This means that algal biofuels maintain the atmosphere's equilibrium. 
 
-Watch [this video](https://www.youtube.com/watch?v=IxyvVkeW7Nk&feature=youtu.be) from the Department of Energy for a quick visual of how this takes place or [this one](https://www.youtube.com/watch?v=vZdAShbHMHI&feature=youtu.be) from Exxon Mobile which does it on a much smaller scale.
+For a quick visual of how this takes place watch [this video](https://www.youtube.com/watch?v=vZdAShbHMHI&feature=youtu.be) from Exxon Mobile. 
 
 ## **Benefits of Algal Biofuels:**
 
