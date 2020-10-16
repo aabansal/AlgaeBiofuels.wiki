@@ -1,4 +1,4 @@
-[Introduction](Intro)
+[Introduction](Introduction)
 
 [Raceway Pond Model: Getting Started](Raceway-Pond-Model-Introduction)
 
